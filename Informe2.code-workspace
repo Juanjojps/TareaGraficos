@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Informe2"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"powershell.cwd": "TareaGraficos"
+	}
+}
